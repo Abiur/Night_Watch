@@ -1,0 +1,19 @@
+{
+  "name": "night-watch",
+  "version": "1.0.0",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/night0.js && node test/compiler.js && node test/edge.js && node test/regress.js && node test/api.js && node test/reasons.js && node test/local.js",
+    "load": "node test/load.js",
+    "smoke": "node test/live.js",
+    "test:e2e": "node test/e2e.js",
+    "test:redis": "node test/redis-fake.js",
+    "test:chaos": "node test/chaos.js",
+    "build:local": "node scripts/build-local.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

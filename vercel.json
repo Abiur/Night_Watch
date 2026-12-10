@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    { "source": "/health", "destination": "/api/health" },
+    { "source": "/decide", "destination": "/api/decide" },
+    { "source": "/api/:path*", "destination": "/api/notfound" }
+  ],
+  "functions": {
+    "api/decide.js": { "maxDuration": 30 },
+    "api/batch.js": { "maxDuration": 30 },
+    "api/compile.js": { "maxDuration": 10 }
+  }
+}

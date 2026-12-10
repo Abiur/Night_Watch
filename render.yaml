@@ -1,0 +1,9 @@
+# Optional always-on host (recommended backup to Vercel because the engine keeps per-night state in memory)
+services:
+  - type: web
+    name: night-watch
+    runtime: node
+    plan: free
+    buildCommand: "true"
+    startCommand: node server.js
+    healthCheckPath: /health
